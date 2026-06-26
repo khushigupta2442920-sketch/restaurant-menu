@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+
+<link
+      href="https://fonts.googleapis.com/css2?family=Poppins&display=swap"
+      rel="stylesheet"
+    />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh"
+rel="stylesheet">
+
+<div class="header">
+    
+    <a href="#">Home</a>
+    <a href="#">contact</a>
+    <a href="#">location</a>
+    <a href="#">share</a>
+
+</div>
+
+<div class="name"><h1 style="color: rgb(60, 48, 48); "> Hotel raj pal☕</h1></div>
+    <div class="main-container">
+      <div class="impo">
+                <h1>Breakfast</h1>
+        <div class="right"><img src="https://www.heynutritionlady.com/wp-content/uploads/2019/09/vegetarian-breakfast.jpg" alt="beakfast special" >
+            
+        </div>
+            <div class="menu-iten">
+                <span>Classic Pancake:</span>
+                <span>120</span>
+                <button onclick="orderMe('Classic Pancake', 120,this)">Add</button>
+            </div>
+           <div class="menu-iten">
+            <span>Avocado Toast: </span>   
+             <span> 180</span>
+            <button onclick="orderMe('Avocado Toast', 180,this)">Add</button>
+        </div>
+           <div class="menu-iten">
+            <span>French Toast: </span>
+                 <span> 130</span>
+            <button onclick="orderMe('French Toast', 130,this)">Add</button>
+        </div>
+           <div class="menu-iten"> 
+            <span>Breakfast Burrito:</span> 
+            <span> 200</span>
+            <button onclick="orderMe('Breakfast Burrito', 200,this)">Add</button> </div>
+            
+            </div>
+    <div class="impo"><h1>Lunch</h1>
+           <div class="right"><img src="https://t3.ftcdn.net/jpg/08/20/09/82/240_F_820098215_2qzEzzDTRg699Tc9dELKK5MIgEhHW3Ek.jpg" alt="lunch special" ></div>
+                
+           <div class="menu-iten">
+            <span>Veg Biryani:</span>
+            <span>280</span>
+            <button onclick="orderMe('Veg Biryani', 280,this)">Add</button>
+           </div>
+           <div class="menu-iten">
+            <span> Paneer Biryani:</span>
+            <span>800</span>
+            <span></span>
+            <button onclick="orderMe('Paneer Biryani', 800,this)">Add</button>
+           </div >
+           <div class="menu-iten"> 
+            <span>curd Rice</span>
+            <span>200</span>
+            <button onclick="orderMe('curd Rice', 200,this)">Add</button>
+           </div>
+           <div class="menu-iten">
+            <span>veg pulav</span>
+            <span>300</span>
+            <button onclick="orderMe('veg pulav', 300,this)">Add</button>
+           </div>
+           <div class="menu-iten">
+            <span> Kaju pulav</span>
+            <span>320</span>
+            <button onclick="orderMe('Kaju pulav', 320,this)">Add</button>
+           </div>
+           <div class="menu-iten">
+            <span>jeera pulav</span>
+            <span>180</span>
+            <button onclick="orderMe('jeera pulav', 180,this)">Add</button>
+           </div>
+           <div class="menu-iten">
+            <span>desi dal chawal bhunjiya</span>
+            <span>100</span>
+            <button onclick="orderMe('desi dal chawal bhunjiya', 100,this)">Add</button>
+           </div>
+           </div>
+           <div class="impo"><h1>Dinner</h1>
+           <div> <img src="https://www.shutterstock.com/image-photo/paneer-butter-masala-served-naan-260nw-2205055391.jpg" alt="dinner special" ></div>
+           
+
+           <div class="menu-iten">
+            <span>Nan-roti</span>
+            <span>80</span>
+            <button onclick="orderMe('Nan-roti', 80,this)">Add</button>
+           </div>
+           <div class="menu-iten">
+            <span>tandoori Roti</span>
+            <span>20</span>
+                <button onclick="orderMe('tandoori Roti', 20,this)">Add</button>
+            </div>
+           <div class="menu-iten">
+           <span> Rumali Roti</span>
+           <span>25</span>
+            <button onclick="orderMe('Rumali Roti', 25,this)">Add</button>
+        </div>
+           <div class="menu-iten">
+            <span>Phulka</span>
+            <span>5</span>
+            <button onclick="orderMe('Phulka', 5,this)">Add</button>
+        </div>
+           <div class="menu-iten">
+            
+            <span>Missi Roti</span>
+            <span>60</span>
+            <button onclick="orderMe('Missi Roti', 60,this)">Add</button> </div>
+           <div class="menu-iten">
+            <span>Paneer Butter Masala</span>
+            <span>350</span>
+            <button onclick="orderMe('Paneer Butter Masala', 350,this)">Add</button>
+           </div>
+           <div class="menu-iten">
+            <span>Paneer lababdar</span>
+            <span>270</span>
+            <button onclick="orderMe('Paneer lababdar', 270,this)">Add</button>
+           </div>
+           <div class="menu-iten">
+            <span>Shahi Paneer</span>
+            <span>260</span>
+            <button onclick="orderMe('Shahi Paneer', 260,this)">Add</button>
+           </div>
+           <div class="menu-iten">
+            <span>Kadai Paneer</span>
+            <span>280</span>
+            <button onclick="orderMe('Kadai Paneer', 280,this)">Add</button>
+           </div>
+           <div class="menu-iten"> 
+            <span>Paneer Bhurji</span>
+            <span>300</span>
+            <button onclick="orderMe('Paneer Bhurji', 300,this)">Add</button>
+           </div>
+           </div>
+           <div class="container">
+           <div class="food">
+            <img class="mini" src="https://bakewithshivesh.com/wp-content/uploads/2021/07/IMG_0745-scaled.jpg" alt="cake-image">
+            <hr>
+            <span>Pastry : 80</span>
+            <small>choose flavour</small>
+            <div class="okay">
+            <button onclick="orderMe('pastry', 80,this)"> Add</button>
+           </div>
+           </div>
+           
+           <div class="food">
+            <img class="mini" src="https://tse4.mm.bing.net/th/id/OIP.OYmf_qkFW7-wFOhPiamp2wHaHa?pid=Api&P=0&h=180" alt="pizzaimage">
+            <hr>
+            <span>Pizza : 100</span>
+           <div class="okay">
+            <button onclick="orderMe('pizza', 100,this)">Add</button>
+        </div>
+        </div>
+           <div class="food">
+            <img src="https://img.freepik.com/premium-photo/realistic-burger-hd-images-free-download-professional-food-burger-wallpaper_88650-3828.jpg?w=2000" alt="burgerimage" class="mini">
+            <span>🍔burger: 60</span>
+            <div>
+            <button onclick="orderMe('burger', 60,this)">Add</button>
+            </div>
+        </div>
+           <div class="food"> 
+            <img src="https://spoonsofflavor.com/wp-content/uploads/2019/09/Simple-Maggi-Masala-Noodles-At-Home.jpg" alt="maggi-image" class="mini">
+            <span>🥘maggi: 70</span>
+            <div class="okay">
+            <button onclick="orderMe('maggi', 100,this)">Add</button>
+           
+        </div>
+     </div>
+     <div class="food"> 
+            <img src="https://tse3.mm.bing.net/th/id/OIP.yNvFin0xeEuHuWXLmeEWdQHaHa?pid=Api&P=0&h=180" alt="momos-image" class="mini">
+            <hr>
+            <span>🔥momos : 60</span>
+            <div class="okay">
+            <button onclick="orderMe('momos', 100,this)">Add</button>
+        </div>
+     </div>
+     <div class="food"> 
+            <img src="https://i.pinimg.com/originals/43/2b/e9/432be9f374ad1d1efcd5f3bccd3aa0c1.webp" alt="manchurian-image" class="mini">
+            <hr>
+            <span>🍛manchurian : 80</span>
+            <div class="okay">
+            <button onclick="orderMe('manchurian', 100,this)">Add</button>
+        </div>
+     </div>
+     <div class="food"> 
+            <img src="https://i.pinimg.com/originals/8e/fe/31/8efe31421363f399dd7ac5bfbc914b6b.jpg" alt="noodles" class="mini">
+            <hr>
+            <span>🍜noodles : 60</span>
+            <div class="okay">
+            <button onclick="orderMe('noodles ', 100,this)">Add</button>
+        </div>
+     </div>
+     <div class="food"> 
+            <img src="https://zawajfr.com/wp-content/uploads/2025/09/nawras6844_Vegetable_Spring_Rolls_-v_7_dd4dae49-d50f-48b9-857f-c7b469a3c9cf_0_11zon.webp" alt="springroll" class="mini">
+            <hr>
+            <span>🍡spring roll : 55</span>
+            <div class="okay">
+            <button onclick="orderMe('spring roll', 100,this)">Add</button>
+        </div>
+     </div>
+     <div class="food"> 
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSLB7zfxFCFag7Pt9CHnH3wk61PILgDo5CCTxT01YjSmEKOVY6uskLp8qEnLi8sIsAAMBOWo4AGXHUavOeuWowkrR4u4QtSlryJKCwcR837ajLT906ZOcBhwQuomU453tC8azJe5SikPUleEkJhz-FmTQKa8frlxB7tir-_0V97PqF89QHvQfh5iNH/s16000/IMG_20220904_210330.jpg" alt="chole bhature" class="mini">
+           <hr>
+           <span>🥰chole bhature :40 for 1 picec</span>
+            <div class="okay">
+            <button onclick="orderMe('chole bhature', 100,this)">Add</button>
+        </div>
+     </div>
+     <div class="food"> 
+            <img src="https://www.recipetineats.com/wp-content/uploads/2021/02/Samosas-on-plate.jpg"alt="samosa" class="mini">
+            <hr>
+            <span>samosa</span>
+            <div class="okay">
+            <button onclick="orderMe('samosa', 100,this)">Add</button>
+        </div>
+     </div>
+     <div class="food"> 
+            <img src="https://img.freepik.com/premium-photo/juicy-tandoori-paneer-tikka-white-background-paneer-tikka-image-photography_1020697-118609.jpg?w=2000" alt="paneer-tikka" class="mini">
+            <hr>
+            <span>paneer tikka </span>
+            <div class="okay">
+            <button onclick="orderMe('paneer tikka ', 100,this)">Add</button>
+        </div>
+     </div>
+     </div>
+           
+           <div class="section-title">
+            <h2>COFFEE OPTION☕</h2>
+        </div>
+        <div class="menu-container">
+           <div class="menu-iten">
+           <span> 1 ☕black coffee</span>
+           <button class="add-btn" onclick="orderMe('black coffee',200,this)">Add</button>
+        </div>
+           <div class="menu-iten">
+            <span>2 ☕Cold coffee</span>
+            <button class="add-btn"  onclick="orderMe('cold coffee',180,this)">Add</button>
+        </div>
+           <div class="menu-iten">
+            <span>3 Cappuccino</span>
+            <button class="add-btn"  onclick="orderMe('cappucino',180,this)">Add</button>
+        </div>
+        </div>
+           <div class="bill container">
+           <h2>Aapka Order</h2>
+           <ul id="order-list"></ul>
+           <h3 class="total-line">
+            Total Bill: <span id="total-amount">0</span>
+           </h3>
+           <button onclick="placeOrder()" class="placeord"> Place Order</button>
+           </div>
+           
+           <hr style="color:blanchedalmond">
+           
+
+           <label for="feedback" style=color:white;>provide your valuable feedback</label>
+           <textarea rows="8" id="feedback" name="comments"></textarea>
+           </div>
+           <footer style="background-color: #c23333; color: #ffffff; text-align: center; padding: 25px 15px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin-top: 50px; border-top: 4px solid #FF6B35;">
+    
+    <p style="margin: 0 0 10px 0; font-weight: bold; color: #FF6B35; letter-spacing: 1px; font-size: 15px;">
+        ⚠️ DEMO PROJECT DISCLAIMER
+    </p>
+    
+    <p style="margin: 0 0 15px 0; color: #cccccc; font-size: 13px; line-height: 1.6; max-width: 600px; margin-left: auto; margin-right: auto;">
+        This website is a frontend prototype built exclusively for educational and portfolio purposes to demonstrate interactive web development skills (HTML, CSS, and JavaScript). No real transactions or food orders are processed or delivered here.
+    </p>
+    
+    <p style="margin: 0; font-size: 12px; color: #888888; border-top: 1px solid #333333; padding-top: 12px;">
+        &copy; 2026 | Designed & Developed with ❤️ by <span style="color: #FF6B35; font-weight: bold;">Khushi kumari Gupta</span>
+    </p>
+
+</footer>
+           
+           
+           <script src="app.js"></script>
+        </body>
+        </html>
+    
